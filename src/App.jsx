@@ -1,5 +1,5 @@
 import { useState } from 'react'
-
+import { getPlatos } from './services/api'
 import './App.css'
 
 function App() {
