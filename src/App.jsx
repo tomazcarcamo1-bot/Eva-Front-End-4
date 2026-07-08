@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 import { useEffect, useState } from "react";
 import "./App.css";
 
@@ -140,3 +141,21 @@ function App() {
 }
 
 export default App;
+=======
+import { useState } from 'react'
+import { getPlatos } from './services/api'
+import { Navbar } from './components/Navbar'
+import './App.css'
+
+function App() {
+  const [count, setCount] = useState(0)
+
+  return (
+    <h1>
+      tal
+    </h1>
+  )
+}
+
+export default App
+>>>>>>> 37ff331388af33e5a996d0c8825aa390baa1cea4

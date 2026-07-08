@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 const API_URL = "https://www.themealdb.com/api/json/v1/1/filter.php?a=Chile";
 
 export async function obtenerPlatos() {
@@ -26,3 +27,18 @@ export async function obtenerPlatos() {
         throw error;
     }
 }
+=======
+export const getPlatos = async () => {
+    try {
+        const response = await
+            fetch('https://www.themealdb.com/api/json/v1/1/filter.php?a=Chile');
+        if (!response.ok) {
+            throw new Error(`Error HTTP: ${response.status}`);
+        }
+        return await response.json();
+    } catch (error) {
+        console.error("Error en el servicio de productos:", error);
+        throw error;
+    }
+};
+>>>>>>> 37ff331388af33e5a996d0c8825aa390baa1cea4
